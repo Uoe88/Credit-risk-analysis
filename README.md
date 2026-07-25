@@ -161,15 +161,6 @@ Phân tích ảnh hưởng của lịch sử nợ xấu đến khả năng phát
 
 ---
 
-# 🚀 Hướng phát triển
-
-- Xây dựng mô hình Machine Learning dự đoán khả năng vỡ nợ.
-- Phát triển Dashboard tương tác bằng Streamlit hoặc Dash.
-- Đánh giá mức độ ảnh hưởng của các biến bằng các mô hình học máy.
-- So sánh hiệu quả giữa nhiều thuật toán phân loại khác nhau.
-
----
-
 ## 👤 Tác giả
 
 **Quách Hải Oanh**
