@@ -119,7 +119,7 @@ So sánh phân phối lãi suất giữa nhóm trả nợ đúng hạn và nhóm
 
 So sánh phân bố số tiền vay giữa hai nhóm khách hàng bằng Boxplot.
 
-![](images/07_loan_amount_boxplot.png)
+![](images/03_loan_amount_boxplot.png)
 
 ---
 
@@ -129,7 +129,7 @@ So sánh phân bố số tiền vay giữa hai nhóm khách hàng bằng Boxplot
 
 Đánh giá tỷ lệ nợ xấu theo từng loại hình sở hữu nhà ở.
 
-![](images/03_home_ownership.png)
+![](images/07_home_ownership.png)
 
 ---
 
