@@ -1,4 +1,4 @@
-# 📊 Phân tích Rủi ro Tín dụng bằng Python
+# 📊 Phân tích rủi ro tín dụng bằng Python
 
 ## 📌 Giới thiệu
 
