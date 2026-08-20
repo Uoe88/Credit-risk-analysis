@@ -144,11 +144,9 @@ Phân tích ảnh hưởng của lịch sử nợ xấu đến khả năng phát
 # 🔍 Kết quả chính
 
 - Tỷ lệ vay trên thu nhập (DTI) càng cao thì tỷ lệ nợ xấu càng có xu hướng tăng.
-- Tỷ lệ nợ xấu tăng rõ rệt ở các nhóm xếp hạng tín dụng có mức độ rủi ro cao.
+- Tỷ lệ nợ xấu tăng rõ rệt ở các nhóm xếp hạng tín dụng có mức độ rủi ro cao cho thấy mô hình phân loại đánh giá khá chính xác.
 - Khách hàng có lịch sử nợ xấu có khả năng phát sinh nợ xấu cao hơn đáng kể.
-- Nhóm khách hàng nợ xấu thường có lãi suất vay cao hơn nhóm trả nợ đúng hạn.
-- Nhóm nợ xấu có xu hướng vay số tiền lớn hơn so với nhóm còn lại.
-
+- Nhóm khách hàng sở hữu hình thức nhà ở thuê, không ổn định thì có tỷ lệ nợ xấu cao hơn
 ---
 
 # 💡 Khuyến nghị
@@ -156,7 +154,7 @@ Phân tích ảnh hưởng của lịch sử nợ xấu đến khả năng phát
 - Tăng cường kiểm soát các hồ sơ có tỷ lệ vay trên thu nhập (DTI) cao.
 - Áp dụng quy trình thẩm định chặt chẽ hơn đối với các hạng tín dụng có rủi ro cao.
 - Theo dõi sát các mục đích vay có tỷ lệ nợ xấu cao để điều chỉnh chính sách cấp tín dụng.
-- Sử dụng lịch sử nợ xấu như một tiêu chí quan trọng trong mô hình chấm điểm tín dụng.
+- Sử dụng lịch sử nợ xấu, hình thức sở hữu nhà ở, DTI như một tiêu chí quan trọng trong mô hình chấm điểm tín dụng.
 - Đánh giá đồng thời hạn mức vay và lãi suất nhằm cân bằng giữa tăng trưởng tín dụng và kiểm soát rủi ro.
 
 ---
@@ -165,4 +163,4 @@ Phân tích ảnh hưởng của lịch sử nợ xấu đến khả năng phát
 
 **Quách Hải Oanh**
 
-**Data Analyst Portfolio**
+
