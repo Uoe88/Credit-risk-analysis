@@ -143,19 +143,25 @@ Phân tích ảnh hưởng của lịch sử nợ xấu đến khả năng phát
 
 # 🔍 Kết quả chính
 
-- Tỷ lệ vay trên thu nhập (DTI) càng cao thì tỷ lệ nợ xấu càng có xu hướng tăng.
+- Tỷ lệ nợ xấu tăng vọt từ 22,0% ở nhóm vay/thu nhập 20–30% lên 68,9% ở nhóm 30–40% và 74,2% ở nhóm >40%.
 - Tỷ lệ nợ xấu tăng rõ rệt ở các nhóm xếp hạng tín dụng có mức độ rủi ro cao cho thấy mô hình phân loại đánh giá khá chính xác.
 - Khách hàng có lịch sử nợ xấu có khả năng phát sinh nợ xấu cao hơn đáng kể.
-- Nhóm khách hàng sở hữu hình thức nhà ở thuê, không ổn định thì có tỷ lệ nợ xấu cao hơn
+- Với các hạng tín dụng rủi ro cao hoặc nhóm khách hàng có hình thức nhà ở kém ổn định hơn — đặc biệt nhóm thuê nhà (RENT) có tỷ lệ nợ xấu 31,6% so với 7,5% ở nhóm sở hữu nhà (OWN)
+- Các mục đích như cơ cấu nợ (DEBTCONSOLIDATION — 28,7%), y tế (MEDICAL — 26,8%) và cải tạo nhà (HOMEIMPROVEMENT — 26,1%) ghi nhận tỷ lệ nợ xấu cao hơn đáng kể so với các nhóm như đầu tư/kinh doanh (VENTURE — 14,9%) hay giáo dục (EDUCATION — 17,3%).
+- Khách hàng có lịch sử nợ xấu (Y) có tỷ lệ nợ xấu 37,9%, cao gấp hơn hai lần nhóm không có (N — 18,4%).
 ---
 
 # 💡 Khuyến nghị
 
-- Tăng cường kiểm soát các hồ sơ có tỷ lệ vay trên thu nhập (DTI) cao.
-- Áp dụng quy trình thẩm định chặt chẽ hơn đối với các hạng tín dụng có rủi ro cao.
-- Theo dõi sát các mục đích vay có tỷ lệ nợ xấu cao để điều chỉnh chính sách cấp tín dụng.
-- Sử dụng lịch sử nợ xấu, hình thức sở hữu nhà ở, DTI như một tiêu chí quan trọng trong mô hình chấm điểm tín dụng.
-- Đánh giá đồng thời hạn mức vay và lãi suất nhằm cân bằng giữa tăng trưởng tín dụng và kiểm soát rủi ro.
+- Kiểm soát chặt các hồ sơ có tỷ lệ vay trên thu nhập (DTI) trên 30%: Cần thiết lập ngưỡng cảnh báo khi DTI vượt 30%, yêu cầu đối chiếu kỹ khả năng trả nợ thực tế, giới hạn hạn mức vay tối đa hoặc tăng tỷ lệ vốn tự có/tài sản đảm bảo cho các hồ sơ vượt ngưỡng này.
+
+- Siết quy trình thẩm định theo hạng tín dụng và phân khúc nhà ở rủi ro cao: Áp dụng luồng phê duyệt bổ sung (thẩm định nhiều lớp) cho các hạng tín dụng rủi ro cao và nhóm nhà ở kém ổn định như thuê nhà (RENT — 31,6%) hoặc OTHER (31,1%), so với tỷ lệ 7,5% ở nhóm sở hữu nhà (OWN). Yêu cầu bổ sung chứng từ chứng minh tính ổn định của nguồn thu nhập (hợp đồng lao động, thâm niên, sao kê nhiều kỳ) hoặc điều kiện bảo lãnh trước khi giải ngân.
+
+- Theo dõi sát và phân hóa chính sách theo từng mục đích vay: Theo dõi riêng từng mục đích vay để áp dụng hạn mức, điều kiện hồ sơ và chính sách tín dụng phù hợp thay vì áp dụng đồng nhất. Điều chỉnh chặt điều kiện hồ sơ, hạn mức và mức ưu tiên phê duyệt cho các nhóm rủi ro cao như cơ cấu nợ (28,7%), y tế (26,8%) và cải tạo nhà (26,1%), đồng thời tối ưu giải ngân ở các nhóm an toàn hơn như đầu tư/kinh doanh (14,9%) hay giáo dục (17,3%).
+
+- Đưa lịch sử nợ xấu, loại hình nhà ở và DTI vào tiêu chí chấm điểm rủi ro: Cần tích hợp đầy đủ các biến này cùng mức độ biến động của DTI và tình trạng nhà ở vào thang điểm/mô hình đánh giá rủi ro tín dụng để phân tầng hồ sơ chính xác hơn.
+
+- Đánh giá đồng thời hạn mức vay, lãi suất và mức độ rủi ro: Xây dựng ma trận đối chiếu mức lãi suất, hạn mức vay và tỷ lệ nợ xấu theo từng phân khúc khách hàng trước khi ban hành hoặc điều chỉnh gói vay. Việc này giúp kiểm soát biên độ lãi suất và hạn mức hợp lý, tránh đẩy chi phí vay quá cao lên nhóm khách hàng nhạy cảm với áp lực trả nợ (nơi phân phối lãi suất của nhóm nợ xấu tập trung rõ rệt ở vùng cao hơn).
 
 ---
 
